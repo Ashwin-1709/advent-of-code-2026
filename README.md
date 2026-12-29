@@ -39,3 +39,6 @@ Happy Holidays!
 ### Solutions
 #### Day 1
 Brute force the answer
+
+#### Day 2
+The optimal long path is obtained by checking all occurences in the order of `rvbgyo`
