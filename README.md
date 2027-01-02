@@ -42,3 +42,6 @@ Brute force the answer
 
 #### Day 2
 The optimal long path is obtained by checking all occurences in the order of `rvbgyo`
+
+#### Day 3
+To count the rotated squares, we can iterate over all pair of trees and assume them be to ends of a diagonal of a square and find out if there are trees at the other two corners of the square. This can be done in $O(tree^{2})$ or $O(n^{2}m^{2})$.
